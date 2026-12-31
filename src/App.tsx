@@ -200,7 +200,7 @@ export function App() {
             <div className="flex justify-center">
               <div className="animate-float-slow relative overflow-hidden rounded-3xl border-2 border-cyan-400/50 bg-[#051626] p-2 shadow-[0_0_40px_rgba(34,211,238,0.22)]">
                 <img
-                  src="/images/merak-hero.png"
+                  src={`${import.meta.env.BASE_URL}images/merak-hero.png`}
                   alt="Robot Burung Merak Isometrik"
                   className="h-56 w-56 rounded-2xl object-cover sm:h-64 sm:w-64"
                 />
